@@ -1,0 +1,17 @@
+# CCS / Eclipse IDE
+.settings/
+.theia/
+targetConfigs/
+
+# Build output
+Debug/
+Release/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
